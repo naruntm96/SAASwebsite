@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f8f9fc;
+  color: #222;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background: #0f172a;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #cbd5e1;
+  margin: 0 12px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: white;
+}
+
+.nav-btn {
+  padding: 8px 18px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+
+.hero {
+  text-align: center;
+  padding: 90px 10%;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons button {
+  margin: 8px;
+  padding: 12px 26px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: #38bdf8;
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+
+.features {
+  padding: 70px 10%;
+  text-align: center;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+
+.solutions {
+  background: #e2e8f0;
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.solution-box span {
+  display: inline-block;
+  background: white;
+  margin: 10px;
+  padding: 12px 22px;
+  border-radius: 20px;
+}
+
+
+.pricing {
+  padding: 70px 10%;
+  text-align: center;
+}
+
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.price-card {
+  background: white;
+  padding: 30px;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.price {
+  font-size: 22px;
+  margin: 15px 0;
+}
+
+.active {
+  border: 2px solid #38bdf8;
+}
+
+
+.contact {
+  padding: 50px 10%;
+  text-align: center;
+  background: #0f172a;
+  color: white;
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #020617;
+  color: #94a3b8;
+}
